@@ -37,7 +37,7 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
         </a>
     </td>
     <td>
-         <h3><a href="Admin">Administrative </a></h3>
+         <h3><a href="Admin">Admin </a></h3>
          <p>Information about any administrative issues</p>
     </td>
     <tr>
