@@ -9,7 +9,7 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
     <tr>
     <td>
         <a href="Tips-n-Tricks">
-           <img src=[[images/icons/tipsntricks.png]]>
+           <img src="https://github.com/dsti/dsd/wiki/images/icons/tipsntricks.png">
         </a>
     </td>
     <td>
@@ -21,7 +21,7 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
     <tr>
     <td>
         <a href="Projects">
-           <img src=[[images/icons/projects.png]]>
+           <img src="https://github.com/dsti/dsd/wiki/images/icons/projects.png">
         </a>
     </td>
     <td>
@@ -33,7 +33,7 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
     <tr>
     <td>
         <a href="Admin">
-           <img src=[[images/icons/admin.png]]>
+           <img src="https://github.com/dsti/dsd/wiki/images/icons/admin.png">
         </a>
     </td>
     <td>
