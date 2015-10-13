@@ -21,11 +21,11 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
     <tr>
     <td>
         <a href="Projects">
-           <img height=125 width=125 src="https://github.com/dsti/dsd/wiki/images/icons/projects.png">
+           <img height=100 width=100 src="https://github.com/dsti/dsd/wiki/images/icons/projects.png">
         </a>
     </td>
     <td>
-         <h3><a href="Projects">Project </a></h3>
+         <h3><a href="Projects">Projects </a></h3>
          <p>Collection of documented internal project guides from the dsd students.</p>
     </td>
     <tr>
