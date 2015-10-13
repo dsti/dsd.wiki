@@ -1,0 +1,32 @@
+# Data Scientist Designer (dsd) Wiki
+
+This is the official wiki for the *Data Scientist Designer*, or **dsd**. For general information about program, please go to <https://www.datasciencetech.institute/master-programme-msc-data-scientist-designer/>.
+
+
+## Getting Started
+
+<table>
+    <tr>
+    <td>
+        <a href="Tips-n-Tricks">
+           <img src="https://github.com/numenta/nupic/wiki/images/icons/tipsntricks.png"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="Tips-n-Tricks">Tips n' Tricks</a></h3>
+         <p>How-To suggested hints on frequently encountered issues and problems.</p>
+    </td>
+    <tr>
+
+    <tr>
+    <td>
+        <a href="Projects">
+           <img src="https://github.com/numenta/nupic/wiki/images/icons/projects.png"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="Projects">Project </a></h3>
+         <p>Collection of documented internal project guides from the dsd students.</p>
+    </td>
+    <tr>
+</table>
