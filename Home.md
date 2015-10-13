@@ -21,7 +21,7 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
     <tr>
     <td>
         <a href="Projects">
-           <img src="https://github.com/dsti/dsd/wiki/images/icons/projects.png">
+           <img height=50 width=50 src="https://github.com/dsti/dsd/wiki/images/icons/projects.png">
         </a>
     </td>
     <td>
