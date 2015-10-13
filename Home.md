@@ -9,7 +9,7 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
     <tr>
     <td>
         <a href="Tips-n-Tricks">
-           <img height=125 width=125 src="https://github.com/dsti/dsd/wiki/images/icons/tipsntricks.png">
+           <img height=75 width=75 src="https://github.com/dsti/dsd/wiki/images/icons/tipsntricks.png">
         </a>
     </td>
     <td>
