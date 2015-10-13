@@ -8,13 +8,13 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
 <table>
     <tr>
     <td>
-        <a href="Tips-n-Tricks">
-           <img height=95 width=95 src="https://github.com/dsti/dsd/wiki/images/icons/key.png">
+        <a href="Admin">
+           <img height=125 width=125 src="https://github.com/dsti/dsd/wiki/images/icons/admin.png">
         </a>
     </td>
     <td>
-         <h3><a href="Tips-n-Tricks">Tips n' Tricks</a></h3>
-         <p>How-To suggested hints on frequently encountered issues and problems.</p>
+         <h3><a href="Admin">Admin </a></h3>
+         <p>Information about any administrative issues</p>
     </td>
     <tr>
 
@@ -32,13 +32,14 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
 
     <tr>
     <td>
-        <a href="Admin">
-           <img height=125 width=125 src="https://github.com/dsti/dsd/wiki/images/icons/admin.png">
+        <a href="Tips-n-Tricks">
+           <img height=95 width=95 src="https://github.com/dsti/dsd/wiki/images/icons/key.png">
         </a>
     </td>
     <td>
-         <h3><a href="Admin">Admin </a></h3>
-         <p>Information about any administrative issues</p>
+         <h3><a href="Tips-n-Tricks">Tips n' Tricks</a></h3>
+         <p>How-To suggested hints on frequently encountered issues and problems.</p>
     </td>
     <tr>
+
 </table>
