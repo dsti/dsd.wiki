@@ -1,6 +1,6 @@
 # Data Scientist Designer (dsd) Wiki
 
-This is the official wiki for the *Data Scientist Designer*, or **dsd**. For general information about program, please go to <https://www.datasciencetech.institute/master-programme-msc-data-scientist-designer/>.
+This is the official wiki for the *Data Scientist Designer*, or **dsd**. For general information about program, please visit the following [link](https://www.datasciencetech.institute/master-programme-msc-data-scientist-designer/).
 
 
 ## Getting Started
