@@ -29,4 +29,16 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
          <p>Collection of documented internal project guides from the dsd students.</p>
     </td>
     <tr>
+
+    <tr>
+    <td>
+        <a href="Admin">
+           <img src="https://github.com/dsti/dsd/wiki/images/icons/admin.png"/>
+        </a>
+    </td>
+    <td>
+         <h3><a href="Admin">Administrative </a></h3>
+         <p>Information about any administrative issues</p>
+    </td>
+    <tr>
 </table>
