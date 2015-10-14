@@ -50,7 +50,7 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
     </td>
     <td>
          <h3><a href="Resources">Resources </a></h3>
-         <p>Resources recommended by Students and Faculty.</p>
+         <p>Resources recommended from Students and Faculty.</p>
     </td>
     <tr>
 
