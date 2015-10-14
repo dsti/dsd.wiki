@@ -1,1 +1,1 @@
-For additional information, please reference our [faq](FAQ.md).
+For additional information, please reference our [faq](FAQ).
