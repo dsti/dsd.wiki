@@ -37,9 +37,22 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
         </a>
     </td>
     <td>
-         <h3><a href="Tips-n-Tricks">Tips n' Tricks</a></h3>
+         <h3><a href="Tips-n-Tricks">Tips n' Tricks </a></h3>
          <p>How-To suggested hints on frequently encountered issues and problems.</p>
     </td>
     <tr>
+
+    <tr>
+    <td>
+        <a href="Resources">
+           <img height=95 width=95 src="https://github.com/dsti/dsd/wiki/images/icons/resources.png">
+        </a>
+    </td>
+    <td>
+         <h3><a href="Resources">Resources </a></h3>
+         <p>Resources recommended by Students and Faculty.</p>
+    </td>
+    <tr>
+
 
 </table>
