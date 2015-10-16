@@ -55,9 +55,9 @@ This is the official wiki for the *Data Scientist Designer*, or **dsd**. For gen
     <tr>
 
     <tr>
-    <td>
+    <td align="center">
         <a href="Research">
-           <img height=100 width=100 src="https://github.com/dsti/dsd/wiki/images/icons/research.png">
+           <img height=90 width=90 src="https://github.com/dsti/dsd/wiki/images/icons/research.png">
         </a>
     </td>
 
